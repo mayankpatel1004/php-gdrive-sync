@@ -1,0 +1,3 @@
+apply below code to execute script : 
+=========================
+/opt/lampp/bin/php sync_to_drive.php
